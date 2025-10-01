@@ -1,0 +1,16 @@
+{
+  "placements": [
+    { "body": "Sun",     "deg": 139.64, "sign": "Leo",       "house": 8, "wave": 2, "decan": "Leo II",     "mirror": 319.64, "sabian": "The Zuni sun worshippers", "chandra": "A black pearl hidden in an oyster" },
+    { "body": "Moon",    "deg": 59.45,  "sign": "Gemini",    "house": 7, "wave": 5, "decan": "Gemini III" },
+    { "body": "Mercury", "deg": 121.67, "sign": "Leo",       "house": 8, "wave": 10,"decan": "Leo I" },
+    { "body": "Venus",   "deg": 146.70, "sign": "Cancer",    "house": 8, "wave": 8, "decan": "Cancer III" },
+    { "body": "Mars",    "deg": 141.70, "sign": "Cancer",    "house": 8, "wave": 8, "decan": "Cancer III" },
+    { "body": "Jupiter", "deg": 141.53, "sign": "Cancer",    "house": 8, "wave": 8, "decan": "Cancer III" },
+    { "body": "Saturn",  "deg": 358.83, "sign": "Pisces",    "house": 4, "wave": 8, "decan": "Pisces III" },
+    { "body": "Uranus",  "deg": 168.10, "sign": "Virgo",     "house": 9, "wave": 9, "decan": "Virgo II" },
+    { "body": "Neptune", "deg": 229.43, "sign": "Scorpio",   "house": 12,"wave": 9, "decan": "Scorpio III" },
+    { "body": "Pluto",   "deg": 167.22, "sign": "Virgo",     "house": 9, "wave": 9, "decan": "Virgo II" },
+    { "body": "Node",    "deg": 50.78,  "sign": "Taurus",    "house": 6, "wave": 9, "decan": "Taurus II" }
+  ],
+  "meta": { "name": "Example Chart", "datetime": "1966-08-12T15:45:00-04:00", "location": "Peterborough, Ontario" }
+}
